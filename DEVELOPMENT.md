@@ -41,7 +41,7 @@ Check both readers after any maintenance affecting a shared test system.
 
 ## Resume from a fresh checkout
 
-Start in `windows/3.0`. Verify `downloads/SHA256SUMS` and
+Start in the repository root. Verify `downloads/SHA256SUMS` and
 `source/CHECKPOINT-SHA256SUMS` from their respective directories. The build
 runs directly from this tree on Windows with the prerequisites above.
 It does not require the old checkpoint ZIPs, external DevTools or prior

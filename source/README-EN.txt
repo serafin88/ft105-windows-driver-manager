@@ -31,4 +31,4 @@ This license does not cover the proprietary Microarray
 driver, which must be obtained separately.
 
 Source code and build instructions:
-https://github.com/serafin88/ft105-libfprint/tree/main/windows/3.0
+https://github.com/serafin88/ft105-windows-driver-manager

@@ -29,4 +29,4 @@ Licence se nevztahuje na proprietární ovladač Microarray,
 který se získává samostatně.
 
 Zdrojový kód a návod k sestavení:
-https://github.com/serafin88/ft105-libfprint/tree/main/windows/3.0
+https://github.com/serafin88/ft105-windows-driver-manager
