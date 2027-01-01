@@ -1,5 +1,14 @@
 # FT105 Fingerprint Driver Manager for Windows
 
+> [!WARNING]
+> **Security Notice and Disclaimer**
+>
+> This unofficial, community-developed driver management utility has not undergone an independent security audit, formal certification, or comprehensive third-party validation. The proprietary Microarray driver is obtained separately; its internal implementation has not been independently verified by this project.
+>
+> Use of this software is at your own risk. No guarantees are provided regarding security, reliability, biometric accuracy, or suitability for security-critical environments. Retain an alternative authentication method, such as a password.
+>
+> This software is provided without warranty, subject to the terms of its applicable license.
+
 ![Release](https://img.shields.io/badge/release-3.0-blue)
 ![Platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-blue)
 ![Architecture](https://img.shields.io/badge/architecture-x64-lightgrey)
