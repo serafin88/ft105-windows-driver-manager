@@ -16,6 +16,12 @@ Portable driver management for the Microarray FT105 fingerprint reader.
   <em>Product illustrations based on the actual FT105 reader.</em>
 </p>
 
+## Application preview
+
+<p align="center">
+  <img src="docs/ft105-manager-screenshot.png" width="420" alt="FT105 Fingerprint Driver Manager 3.0 main menu">
+</p>
+
 ## About
 
 FT105 Fingerprint Driver Manager is a standalone Windows
